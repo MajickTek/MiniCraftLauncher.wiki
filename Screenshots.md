@@ -1,4 +1,4 @@
-#Release 1.5 Hotfix
+# Release 1.5 Hotfix
 ![MiniCraftLauncher 1.5 Hotfix](https://imgur.com/a/RyjahGL)
 
 # Release 1.5
