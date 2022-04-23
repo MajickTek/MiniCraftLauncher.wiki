@@ -1,6 +1,6 @@
-This launcher aims to make modding the game easier.
+This launcher aims to make modding the game easier. Before this existed, most "mods" were complete rewrites/forks of the base game, meaning you couldn't run multiple at once.
 
-There are 3 "launchers":
+There are 3 launch options:
 
 ## Vanilla / No Mods
 This is the same as double-clicking the version normally.
