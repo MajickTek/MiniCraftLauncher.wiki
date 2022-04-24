@@ -8,4 +8,4 @@ Versions that are not based off of MiniCraft+ or MiniCraft+ revived might not ha
 
 If the game does not respect the `--savedir` option but still has saves implemented, they will likely be in the default location (on Windows this is `%appdata%\.playminicraft` or similar)
 
-Additional launch options may be displayed when right-clicking on a version. 
+Additional launch options will be displayed when right-clicking a version and navigating through the `Run` submenu.
