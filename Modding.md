@@ -6,4 +6,6 @@ There are 2 launch options at the moment:
 This is the default option.
 
 ## Fabric
-Using a variation of the [Fabric](https://github.com/FabricMC) API, full mods or small tweaks can be made that are compatible between versions of the game. The coder does not need to mess with any bytecode (although they can, using mixins).
+Using a variation of the [Fabric](https://github.com/FabricMC) API, full mods or small tweaks can be made that are compatible between versions of the game. The coder does not need to mess with any bytecode (although they can, using mixins). Not implemented yet.
+
+More to come!
