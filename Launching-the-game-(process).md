@@ -11,6 +11,6 @@ Here's the process:
   - This determines how the game is launched: Mods or no mods.
 * If it isn't, download it.
 
-Right now, the `LauncherWrapper` is set globally (`Options | Set LauncherWrapper`), meaning the change affects every version. In the future per-version settings will be available (so modpack instances can be created).
+By right-clicking on a version, and navigating into the `Run With` menu, you can select which `LauncherWrapper` to use.
 
-Additional options are presented when right-clicking a version.
+Additional options are presented when right-clicking a version, such as opening the save folder or the mods folder.
