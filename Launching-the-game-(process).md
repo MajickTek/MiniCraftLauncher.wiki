@@ -1,11 +1,16 @@
 After double-clicking a version to download it, you can double-click to launch the jar.
 
-All games are assumed to be based off of MiniCraft+ ([revived](https://github.com/MinicraftPlus/minicraft-plus-revived)), so the default launch options are assumed available. It is also assumed that the user/player has at least Java 8 installed, as that is the recommended minimum for most game versions.
+All games are assumed to be based off of MiniCraft+ ([revived](https://github.com/MinicraftPlus/minicraft-plus-revived)), so the default launch options are assumed available. It is also assumed that the user/player has a Java Runtime Environment installed. The [README](https://github.com/MajickTek/MiniCraftLauncher/blob/main/README.md) will show the latest recommended version.
 
-The command used for launching a game's jar is `java -jar game.jar --savedir x`, where `x` is replaced by the game folder.
+Currently, what happens when you launch a version?
 
-Versions that are not based off of MiniCraft+ or MiniCraft+ revived might not have the `--savedir` option or even have saves at all.
+Here's the process:
 
-If the game does not respect the `--savedir` option but still has saves implemented, they will likely be in the default location (on Windows this is `%appdata%\.playminicraft` or similar)
+* Check if the version is downloaded
+* If it is, pass it to the current `LaunchWrapper`
+  - This determines how the game is launched: Mods or no mods.
+* If it isn't, download it.
 
-Additional launch options will can be found either by right-clicking the version of looking through the `Options` menu.
+Right now, the `LauncherWrapper` is set globally (`Options | Set LauncherWrapper`), meaning the change affects every version. In the future per-version settings will be available (so modpack instances can be created).
+
+Additional options are presented when right-clicking a version.
